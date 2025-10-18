@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pausa Activa Timer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class'
+      }
+    </script>
+    <style>
+      /* Alto contraste */
+      html[data-contrast="true"] {
+        filter: contrast(1.3) saturate(1.2);
+      }
+      html[data-contrast="true"] * {
+        font-weight: 500 !important;
+      }
+      html[data-contrast="true"] button,
+      html[data-contrast="true"] input,
+      html[data-contrast="true"] select {
+        border: 2px solid currentColor !important;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

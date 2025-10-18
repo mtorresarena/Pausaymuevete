@@ -1,0 +1,5 @@
+{
+  "name": "Pausa Activa Timer",
+  "description": "An active break timer to help you move regularly and stay hydrated throughout your workday. Features a configurable work timer, automatic hydration reminders, and random exercise suggestions.",
+  "requestFramePermissions": []
+}
